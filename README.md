@@ -36,22 +36,22 @@ Total: **2,090** lines of code across **29** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 367 · **Forks**: 14 · **Open issues**: 3 · **Contributors**: 2
+- **Stars**: 367 · **Forks**: 14 · **Open issues**: 4 · **Contributors**: 2
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 4 · **Open PRs**: 0 · **Closed issues**: 3 · **Open issues**: 0 · **Commits**: 88
+- **Releases**: 6 · **Merged PRs**: 4 · **Open PRs**: 0 · **Closed issues**: 3 · **Open issues**: 1 · **Commits**: 88
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-07 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-09 | 1 | 1 | 0 | 1 | 0 | 0 |
-| last720d | 2024-12-14 | 6 | 4 | 0 | 3 | 0 | 88 |
+| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-06 | 1 | 0 | 0 | 0 | 1 | 7 |
+| last180d | 2026-06-08 | 1 | 0 | 0 | 0 | 1 | 7 |
+| 360d | 2025-12-10 | 1 | 1 | 0 | 1 | 1 | 8 |
+| last720d | 2024-12-15 | 6 | 4 | 0 | 3 | 1 | 88 |
 
 ## Release assets
 
@@ -69,4 +69,4 @@ Install metadata for netshow lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:41:59Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:04:33Z._
